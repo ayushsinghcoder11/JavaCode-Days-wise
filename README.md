@@ -43,7 +43,7 @@ Operator:- An Operator is an special symbols that perform operation on one or tw
 	 - 		 Subtraction
 	 * 		 Multiplication
 	 / 		 Division
-	 %               Modulus (It collect Remainder)
+	 %		 Modulus (It collect Remainder)
 2. Assignment Operator
 	Assignment operator is used to assign value to a variable.
 	   Symbol 		Description
